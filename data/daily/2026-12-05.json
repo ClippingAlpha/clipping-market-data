@@ -1,0 +1,521 @@
+{
+  "schema_version": 1,
+  "dataset": "ClippingAlpha clipping market, daily",
+  "source": "https://clippingalpha.com",
+  "documentation": "https://clippingalpha.com/data",
+  "repository": "https://github.com/ClippingAlpha/clipping-market-data",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Data: ClippingAlpha (clippingalpha.com)",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T15:45:37.522Z",
+  "checked_at": "2026-12-05T15:43:27.830Z",
+  "totals": {
+    "live_campaigns": 984,
+    "boards_live": 5,
+    "budget_left_usd": 2359704,
+    "new_campaigns_24h": 36,
+    "new_budget_usd_24h": 88890,
+    "new_budget_campaigns_24h": 36,
+    "ended_campaigns_24h": 53
+  },
+  "cpm_index": {
+    "method": "clipcpm-v1",
+    "method_url": "https://clippingalpha.com/index/cpm",
+    "live_read": 984,
+    "campaigns": 960,
+    "excluded": {
+      "flat": 9,
+      "auction": 14,
+      "contest": 0,
+      "other_pay": 0,
+      "no_rate": 0,
+      "too_good": 1
+    },
+    "cells": [
+      {
+        "campaign_type": "all",
+        "platform": "all",
+        "campaigns": 960,
+        "rate_p25_usd": 1,
+        "rate_median_usd": 1.25,
+        "rate_p75_usd": 2
+      },
+      {
+        "campaign_type": "all",
+        "platform": "tiktok",
+        "campaigns": 872,
+        "rate_p25_usd": 1,
+        "rate_median_usd": 1.175,
+        "rate_p75_usd": 2
+      },
+      {
+        "campaign_type": "all",
+        "platform": "instagram",
+        "campaigns": 747,
+        "rate_p25_usd": 1,
+        "rate_median_usd": 1.25,
+        "rate_p75_usd": 2
+      },
+      {
+        "campaign_type": "all",
+        "platform": "youtube",
+        "campaigns": 515,
+        "rate_p25_usd": 1,
+        "rate_median_usd": 1.5,
+        "rate_p75_usd": 2
+      },
+      {
+        "campaign_type": "all",
+        "platform": "x",
+        "campaigns": 176,
+        "rate_p25_usd": 1,
+        "rate_median_usd": 1.5,
+        "rate_p75_usd": 2
+      },
+      {
+        "campaign_type": "all",
+        "platform": "facebook",
+        "campaigns": 52,
+        "rate_p25_usd": 0.5,
+        "rate_median_usd": 1,
+        "rate_p75_usd": 2
+      },
+      {
+        "campaign_type": "clipping",
+        "platform": "all",
+        "campaigns": 598,
+        "rate_p25_usd": 1,
+        "rate_median_usd": 1.5,
+        "rate_p75_usd": 2
+      },
+      {
+        "campaign_type": "clipping",
+        "platform": "tiktok",
+        "campaigns": 534,
+        "rate_p25_usd": 1,
+        "rate_median_usd": 1.275,
+        "rate_p75_usd": 2
+      },
+      {
+        "campaign_type": "clipping",
+        "platform": "instagram",
+        "campaigns": 515,
+        "rate_p25_usd": 1,
+        "rate_median_usd": 1.5,
+        "rate_p75_usd": 2
+      },
+      {
+        "campaign_type": "clipping",
+        "platform": "youtube",
+        "campaigns": 361,
+        "rate_p25_usd": 1,
+        "rate_median_usd": 1.4,
+        "rate_p75_usd": 2
+      },
+      {
+        "campaign_type": "clipping",
+        "platform": "x",
+        "campaigns": 119,
+        "rate_p25_usd": 1,
+        "rate_median_usd": 1.2,
+        "rate_p75_usd": 2
+      },
+      {
+        "campaign_type": "clipping",
+        "platform": "facebook",
+        "campaigns": 30,
+        "rate_p25_usd": 1,
+        "rate_median_usd": 1,
+        "rate_p75_usd": 1.875
+      },
+      {
+        "campaign_type": "ugc",
+        "platform": "all",
+        "campaigns": 168,
+        "rate_p25_usd": 1,
+        "rate_median_usd": 2,
+        "rate_p75_usd": 3
+      },
+      {
+        "campaign_type": "ugc",
+        "platform": "tiktok",
+        "campaigns": 162,
+        "rate_p25_usd": 1,
+        "rate_median_usd": 2,
+        "rate_p75_usd": 3
+      },
+      {
+        "campaign_type": "ugc",
+        "platform": "instagram",
+        "campaigns": 140,
+        "rate_p25_usd": 1,
+        "rate_median_usd": 2,
+        "rate_p75_usd": 3
+      },
+      {
+        "campaign_type": "ugc",
+        "platform": "youtube",
+        "campaigns": 101,
+        "rate_p25_usd": 1,
+        "rate_median_usd": 2,
+        "rate_p75_usd": 3
+      },
+      {
+        "campaign_type": "ugc",
+        "platform": "x",
+        "campaigns": 36,
+        "rate_p25_usd": 1,
+        "rate_median_usd": 2,
+        "rate_p75_usd": 3
+      },
+      {
+        "campaign_type": "ugc",
+        "platform": "facebook",
+        "campaigns": 13,
+        "rate_p25_usd": 1,
+        "rate_median_usd": 2,
+        "rate_p75_usd": 3
+      },
+      {
+        "campaign_type": "logo",
+        "platform": "all",
+        "campaigns": 30,
+        "rate_p25_usd": 0.2,
+        "rate_median_usd": 0.35,
+        "rate_p75_usd": 0.8
+      },
+      {
+        "campaign_type": "logo",
+        "platform": "tiktok",
+        "campaigns": 21,
+        "rate_p25_usd": 0.15,
+        "rate_median_usd": 0.25,
+        "rate_p75_usd": 0.5
+      },
+      {
+        "campaign_type": "logo",
+        "platform": "instagram",
+        "campaigns": 30,
+        "rate_p25_usd": 0.2,
+        "rate_median_usd": 0.35,
+        "rate_p75_usd": 0.8
+      },
+      {
+        "campaign_type": "logo",
+        "platform": "youtube",
+        "campaigns": 16,
+        "rate_p25_usd": 0.1475,
+        "rate_median_usd": 0.2,
+        "rate_p75_usd": 0.425
+      },
+      {
+        "campaign_type": "logo",
+        "platform": "x",
+        "campaigns": 5,
+        "rate_p25_usd": 0.2,
+        "rate_median_usd": 0.2,
+        "rate_p75_usd": 0.25
+      },
+      {
+        "campaign_type": "music",
+        "platform": "all",
+        "campaigns": 164,
+        "rate_p25_usd": 1,
+        "rate_median_usd": 1,
+        "rate_p75_usd": 1.5
+      },
+      {
+        "campaign_type": "music",
+        "platform": "tiktok",
+        "campaigns": 155,
+        "rate_p25_usd": 1,
+        "rate_median_usd": 1,
+        "rate_p75_usd": 1.25
+      },
+      {
+        "campaign_type": "music",
+        "platform": "instagram",
+        "campaigns": 62,
+        "rate_p25_usd": 0.2875,
+        "rate_median_usd": 1,
+        "rate_p75_usd": 1.2125
+      },
+      {
+        "campaign_type": "music",
+        "platform": "youtube",
+        "campaigns": 37,
+        "rate_p25_usd": 0.25,
+        "rate_median_usd": 1,
+        "rate_p75_usd": 1
+      },
+      {
+        "campaign_type": "music",
+        "platform": "x",
+        "campaigns": 16,
+        "rate_p25_usd": 1.375,
+        "rate_median_usd": 1.5,
+        "rate_p75_usd": 1.6625
+      },
+      {
+        "campaign_type": "music",
+        "platform": "facebook",
+        "campaigns": 9,
+        "rate_p25_usd": 0.2,
+        "rate_median_usd": 0.2,
+        "rate_p75_usd": 0.2
+      }
+    ]
+  },
+  "campaign_types": [
+    {
+      "campaign_type": "clipping",
+      "live_campaigns": 612,
+      "new_campaigns_24h": 20,
+      "budget_left_usd": 1783145
+    },
+    {
+      "campaign_type": "ugc",
+      "live_campaigns": 175,
+      "new_campaigns_24h": 5,
+      "budget_left_usd": 321951
+    },
+    {
+      "campaign_type": "logo",
+      "live_campaigns": 32,
+      "new_campaigns_24h": 0,
+      "budget_left_usd": 80108
+    },
+    {
+      "campaign_type": "music",
+      "live_campaigns": 165,
+      "new_campaigns_24h": 11,
+      "budget_left_usd": 174500
+    }
+  ],
+  "boards": [
+    {
+      "board": "Content Rewards",
+      "board_slug": "content-rewards",
+      "live_campaigns": 839,
+      "live_by_type": {
+        "clipping": 577,
+        "ugc": 170,
+        "logo": 11,
+        "music": 81
+      },
+      "rate_median_usd": 1.5,
+      "budget_left_usd": 2066159
+    },
+    {
+      "board": "Clipster",
+      "board_slug": "clipster",
+      "live_campaigns": 120,
+      "live_by_type": {
+        "clipping": 19,
+        "ugc": 4,
+        "logo": 13,
+        "music": 84
+      },
+      "rate_median_usd": 1,
+      "budget_left_usd": 204812
+    },
+    {
+      "board": "Promote.fun",
+      "board_slug": "promote-fun",
+      "live_campaigns": 12,
+      "live_by_type": {
+        "clipping": 11,
+        "ugc": 1,
+        "logo": 0,
+        "music": 0
+      },
+      "rate_median_usd": 2,
+      "budget_left_usd": 54689
+    },
+    {
+      "board": "Clipstake",
+      "board_slug": "clipstake",
+      "live_campaigns": 11,
+      "live_by_type": {
+        "clipping": 3,
+        "ugc": 0,
+        "logo": 8,
+        "music": 0
+      },
+      "rate_median_usd": 0.8,
+      "budget_left_usd": 31008
+    },
+    {
+      "board": "Vyro",
+      "board_slug": "vyro",
+      "live_campaigns": 2,
+      "live_by_type": {
+        "clipping": 2,
+        "ugc": 0,
+        "logo": 0,
+        "music": 0
+      },
+      "rate_median_usd": 0.7,
+      "budget_left_usd": 3036
+    },
+    {
+      "board": "Discord",
+      "board_slug": "discord",
+      "live_campaigns": 0,
+      "live_by_type": {
+        "clipping": 0,
+        "ugc": 0,
+        "logo": 0,
+        "music": 0
+      },
+      "rate_median_usd": null,
+      "budget_left_usd": null
+    },
+    {
+      "board": "Evangelist",
+      "board_slug": "evangelist",
+      "live_campaigns": 0,
+      "live_by_type": {
+        "clipping": 0,
+        "ugc": 0,
+        "logo": 0,
+        "music": 0
+      },
+      "rate_median_usd": null,
+      "budget_left_usd": null
+    }
+  ],
+  "platforms": [
+    {
+      "platform": "tiktok",
+      "name": "TikTok",
+      "live_campaigns": 894,
+      "rate_median_usd": 1.15,
+      "budget_left_usd": 2143752,
+      "budget_lasted_median_days": 10
+    },
+    {
+      "platform": "instagram",
+      "name": "Instagram",
+      "live_campaigns": 768,
+      "rate_median_usd": 1.25,
+      "budget_left_usd": 2045544,
+      "budget_lasted_median_days": 15
+    },
+    {
+      "platform": "youtube",
+      "name": "YouTube",
+      "live_campaigns": 535,
+      "rate_median_usd": 1.5,
+      "budget_left_usd": 1508602,
+      "budget_lasted_median_days": 18
+    },
+    {
+      "platform": "x",
+      "name": "X",
+      "live_campaigns": 187,
+      "rate_median_usd": 1.5,
+      "budget_left_usd": 571706,
+      "budget_lasted_median_days": 16
+    }
+  ],
+  "niches": [
+    {
+      "niche": "podcast",
+      "name": "Podcasts",
+      "live_campaigns": 122,
+      "rate_median_usd": 1.5,
+      "budget_left_usd": 411236,
+      "budget_lasted_median_days": 18
+    },
+    {
+      "niche": "streams",
+      "name": "Streams",
+      "live_campaigns": 49,
+      "rate_median_usd": 1,
+      "budget_left_usd": 160202,
+      "budget_lasted_median_days": 23
+    },
+    {
+      "niche": "gaming",
+      "name": "Gaming",
+      "live_campaigns": 128,
+      "rate_median_usd": 1,
+      "budget_left_usd": 292529,
+      "budget_lasted_median_days": 11
+    },
+    {
+      "niche": "sports",
+      "name": "Sports",
+      "live_campaigns": 38,
+      "rate_median_usd": 1.13,
+      "budget_left_usd": 122970,
+      "budget_lasted_median_days": 13
+    },
+    {
+      "niche": "film-and-tv",
+      "name": "Film and TV",
+      "live_campaigns": 119,
+      "rate_median_usd": 1,
+      "budget_left_usd": 188625,
+      "budget_lasted_median_days": 6
+    },
+    {
+      "niche": "music",
+      "name": "Music",
+      "live_campaigns": 184,
+      "rate_median_usd": 1,
+      "budget_left_usd": 204133,
+      "budget_lasted_median_days": 4
+    },
+    {
+      "niche": "brand-ads",
+      "name": "Brand ads",
+      "live_campaigns": 53,
+      "rate_median_usd": 2,
+      "budget_left_usd": 153660,
+      "budget_lasted_median_days": 18
+    },
+    {
+      "niche": "ugc-and-apps",
+      "name": "UGC and apps",
+      "live_campaigns": 179,
+      "rate_median_usd": 2,
+      "budget_left_usd": 325091,
+      "budget_lasted_median_days": 27
+    },
+    {
+      "niche": "behind-the-scenes",
+      "name": "Behind the scenes",
+      "live_campaigns": 149,
+      "rate_median_usd": 1.23,
+      "budget_left_usd": 411783,
+      "budget_lasted_median_days": 19
+    },
+    {
+      "niche": "gambling",
+      "name": "Gambling",
+      "live_campaigns": 74,
+      "rate_median_usd": 1,
+      "budget_left_usd": 194893,
+      "budget_lasted_median_days": 15
+    },
+    {
+      "niche": "prediction-markets",
+      "name": "Prediction markets",
+      "live_campaigns": 7,
+      "rate_median_usd": 1.75,
+      "budget_left_usd": 11702,
+      "budget_lasted_median_days": null
+    },
+    {
+      "niche": "crypto-trading",
+      "name": "Crypto trading",
+      "live_campaigns": 55,
+      "rate_median_usd": 2,
+      "budget_left_usd": 159079,
+      "budget_lasted_median_days": 31
+    }
+  ]
+}
