@@ -1,0 +1,6 @@
+checked_at,month,method,board,board_slug,campaigns,index_campaigns,rate_p25_usd,rate_median_usd,rate_p75_usd
+2027-01-01T14:16:13.224Z,2027-01,clipcpm-v1,Content Rewards,content-rewards,1210,1171,1,1.5,2
+2027-01-01T14:16:13.224Z,2027-01,clipcpm-v1,Clipster,clipster,76,76,1,1,1.625
+2027-01-01T14:16:13.224Z,2027-01,clipcpm-v1,Clipstake,clipstake,13,13,0.7,1,2.4
+2027-01-01T14:16:13.224Z,2027-01,clipcpm-v1,Vyro,vyro,7,7,0.75,1,1.525
+2027-01-01T14:16:13.224Z,2027-01,clipcpm-v1,Promote.fun,promote-fun,5,5,2,2,2.5
